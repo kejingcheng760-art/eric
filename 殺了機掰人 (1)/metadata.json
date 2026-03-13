@@ -1,0 +1,5 @@
+{
+  "name": "殺了機掰人",
+  "description": "一個以戰爭為背景的射擊遊戲，玩家需要使用 WASD 移動並擊敗不斷出現的敵人。",
+  "requestFramePermissions": []
+}
